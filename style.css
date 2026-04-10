@@ -1,0 +1,132 @@
+/* =========================================
+   VARIABLES ET STYLES DE BASE
+   ========================================= */
+:root {
+  --primary-color: #001f3f; /* Bleu foncé */
+  --secondary-color: #000000; /* Noir */
+  --accent-color: #007bff; /* Bleu vif */
+  --text-color: #333333;
+  --bg-color: #f4f4f4;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  scroll-behavior: smooth; /* Pour un défilement doux vers les formulaires */
+}
+
+/* =========================================
+   CLASSES RÉUTILISABLES (STRUCTURE)
+   ========================================= */
+
+.container {
+  width: 960px;
+  max-width: 95%; /* S'adapte si l'écran est petit */
+  margin: 0 auto;
+}
+
+/* Flexbox pour aligner les éléments (images ou formulaires) côte à côte */
+.flex-row, .image-grid, .forms-section {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap; /* Permet de passer à la ligne sur mobile */
+  margin-bottom: 40px;
+}
+
+/* Style de carte blanche */
+.card-white {
+  background-color: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  flex: 1; /* Chaque carte prend la même largeur */
+  min-width: 250px; /* Évite que les cartes soient trop écrasées */
+  text-align: center;
+}
+
+/* =========================================
+   GESTION DES IMAGES (LA PARTIE QUE TU VOULAIS)
+   ========================================= */
+
+.card-white img {
+  width: 100%;        /* Prend toute la largeur de la carte */
+  height: 200px;      /* HAUTEUR FIXE pour toutes les photos du site */
+  object-fit: cover;  /* COUPE l'image proprement pour remplir les 200px sans la déformer */
+  border-radius: 5px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* =========================================
+   NAVBAR ET BANNIÈRE
+   ========================================= */
+
+.navbar {
+  background-color: var(--secondary-color);
+  color: var(--white);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-title { margin: 0; font-size: 24px; color: var(--accent-color); }
+
+.list-inline { display: flex; gap: 20px; list-style: none; padding: 0; }
+
+.btn-blue {
+  background-color: var(--accent-color);
+  color: var(--white);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.banner {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 100px 0;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.banner h1 { font-size: 40px; }
+
+/* =========================================
+   FORMULAIRES
+   ========================================= */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #f9f9f9;
+}
+
+.footer {
+  background-color: var(--secondary-color);
+  color: #888;
+  padding: 30px 0;
+  text-align: center;
+  margin-top: 50px;
+}
